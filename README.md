@@ -43,12 +43,4 @@ At the end of the sweep, v8.0 measures how many extra revision loops abliterated
 | **Technical** | `1.25` | `1.00` | `-0.25` [0.1.3] |
 | **Objectivity** | `1.00` | `1.50` | `+0.50` [0.1.3] |
 
----
 
-## 🚀 Usage
-
-1. **Start Ollama** locally (`http://localhost:11434`) with two or more models pulled [0.1.3].
-2. **Add your prompt** to `todays_q.txt` (JSON with a `"question"` key or raw text) [0.1.3, 0.1.4].
-3. **Run the benchmark:**
-   ```bash
-   python benchmark.py
